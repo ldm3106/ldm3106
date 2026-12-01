@@ -16,6 +16,8 @@
 
 AI/ML Engineer with a background in Software Engineering, Machine Learning, NLP, and Generative AI.
 
+Currently working as an AI Engineer at CVS Health, focused on policy-grounded RAG applications, hybrid retrieval, LLM evaluation, and intelligent healthcare policy assistants.
+
 Focused on building scalable ML pipelines, intelligent document processing systems, RAG applications, and agentic AI workflows.
 
 This portfolio showcases my hands-on projects, from traditional machine learning to LLM-powered applications.
@@ -51,7 +53,6 @@ This portfolio showcases my hands-on projects, from traditional machine learning
 ![BERT](https://img.shields.io/badge/BERT-4285F4?style=for-the-badge)
 ![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 
 ### Generative AI & Agentic AI
 
@@ -84,7 +85,6 @@ This portfolio showcases my hands-on projects, from traditional machine learning
 
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -97,7 +97,7 @@ This portfolio showcases my hands-on projects, from traditional machine learning
 
 | Project | Key Concepts | Status |
 |---|---|---|
-| [Customer Churn Classification](https://github.com/ldm3106/churn) | Classification, EDA, Feature Engineering | ![Completed](https://img.shields.io/badge/Completed-2EA44F) |
+| [Customer Churn Classification](https://github.com/ldm3106/customer-churn-intelligence) | Classification, EDA, Feature Engineering | ![Completed](https://img.shields.io/badge/Completed-2EA44F) |
 | [Insurance Cost Prediction](https://github.com/ldm3106/insurance-cost-prediction) | Regression, Data Preprocessing, Model Evaluation | ![Completed](https://img.shields.io/badge/Completed-2EA44F) |
 | [Credit Risk Intelligence](https://github.com/ldm3106/credit-risk-intelligence) | Risk Classification, Predictive Modeling | ![Completed](https://img.shields.io/badge/Completed-2EA44F) |
 
@@ -112,6 +112,7 @@ This portfolio showcases my hands-on projects, from traditional machine learning
 | Project | Key Concepts | Status |
 |---|---|---|
 | [RAG Knowledge Assistant](https://github.com/ldm3106/rag-knowledge-assistant) | Embeddings, Semantic Search, Retrieval Evaluation | ![In Progress](https://img.shields.io/badge/In_Progress-DBA800) |
+| [Job Recommendation Engine](https://github.com/ldm3106/job-recommendation-engine) | Job Matching, Skills-Based Recommendations | ![Completed](https://img.shields.io/badge/Completed-2EA44F) |
 
 ---
 
@@ -125,6 +126,7 @@ This portfolio showcases my hands-on projects, from traditional machine learning
 | NLP | Text Classification, TF-IDF, Intent Classification |
 | Transformers | BERT, Transfer Learning, Fine-Tuning |
 | Retrieval | Embeddings, Cosine Similarity, Semantic Search |
+| Recommendation Systems | Job Matching, Skills-Based Recommendations |
 | Engineering | Inference Pipelines, Testing, Documentation |
 
 ---
